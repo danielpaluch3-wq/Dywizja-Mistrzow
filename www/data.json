@@ -1,0 +1,2932 @@
+{
+  "meta": {
+    "appName": "Dywizja Mistrzów",
+    "subtitle": "Polska Liga DLS",
+    "version": "1.0.0",
+    "updatedAt": "2026-12-28T18:35:00Z",
+    "note": "Sezon 1 — pełne archiwum Dywizji A–D i fazy pucharowej Dywizji A"
+  },
+  "adminPin": "1234",
+  "classificationRules": [
+    "Punkty – razem",
+    "Punkty – mecze bezpośrednie",
+    "Różnica bramek – mecze bezpośrednie",
+    "Bramki zdobyte – mecze bezpośrednie",
+    "Różnica bramek – razem",
+    "Bramki zdobyte – razem"
+  ],
+  "zoneLegend": [
+    {
+      "key": "promo",
+      "label": "Awans / Faza pucharowa",
+      "color": "#22c55e"
+    },
+    {
+      "key": "promo_playoff",
+      "label": "Baraż o awans",
+      "color": "#86efac"
+    },
+    {
+      "key": "rel_playoff",
+      "label": "Baraż o utrzymanie",
+      "color": "#ed6c02"
+    },
+    {
+      "key": "relegation",
+      "label": "Spadek",
+      "color": "#ef4444"
+    }
+  ],
+  "players": [
+    {
+      "id": "T01",
+      "teamName": "Widzew Łódź",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T02",
+      "teamName": "PNG Chrobry Głogów",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T03",
+      "teamName": "Błyskawica Kończyce Wielkie",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T04",
+      "teamName": "Soplicowo",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T05",
+      "teamName": "Rataj Team",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T06",
+      "teamName": "WvS",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T07",
+      "teamName": "Tonianka Kraków",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T08",
+      "teamName": "Legia II Warszawa",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T09",
+      "teamName": "Raków",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T10",
+      "teamName": "MKS Ostrovia PNG",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T11",
+      "teamName": "PNG Hell Knights FC",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T12",
+      "teamName": "Dolcan Ząbki",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T13",
+      "teamName": "KSG Górnik Zabrze",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T14",
+      "teamName": "FC Czajonka",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T15",
+      "teamName": "KS Kłos Garzyn",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T16",
+      "teamName": "KS ROW Rybnik",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T17",
+      "teamName": "Rembridge",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T18",
+      "teamName": "Leśne Grajki",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T19",
+      "teamName": "PNG K.S Ruch Chorzów",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T20",
+      "teamName": "FKS Stal Mielec",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T21",
+      "teamName": "Legia Warszawa",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T22",
+      "teamName": "TS Wisła Kraków",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T23",
+      "teamName": "KKS Lucek",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T24",
+      "teamName": "OKS WINOGRADY",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T25",
+      "teamName": "Marcysie-pl",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T26",
+      "teamName": "FC BAYERN MUNCHEN",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T27",
+      "teamName": "KKS Huragan",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T28",
+      "teamName": "BORÓW CITY FC",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T29",
+      "teamName": "PNG Olimpia Grudziądz",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T30",
+      "teamName": "Dyskobolia Grodzisk Wielkopolski",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T31",
+      "teamName": "KP PISKORNIA",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T32",
+      "teamName": "FC Stare Stawy",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T33",
+      "teamName": "Orlicz Suchedniów",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T34",
+      "teamName": "Polne Krzoki Srocko",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T35",
+      "teamName": "Kotwica Kołobrzeg",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T36",
+      "teamName": "MMKD",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T37",
+      "teamName": "Juventus Poraż",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T38",
+      "teamName": "Elerciki-pl",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T39",
+      "teamName": "FC Krzaki",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T40",
+      "teamName": "MKS Odra Wodzisław Śląski",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T41",
+      "teamName": "KKS AC HIROSLAW",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T42",
+      "teamName": "Wielim Szczecinek",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T43",
+      "teamName": "OKS BT Olszyny",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T44",
+      "teamName": "Wisła Płock",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T45",
+      "teamName": "GRZELAK FC",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T46",
+      "teamName": "Club Brugge",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T47",
+      "teamName": "Stal Stalowa Wola",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T48",
+      "teamName": "ENEA KS Energia Kozienice",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T49",
+      "teamName": "Ajax Lubonia",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T50",
+      "teamName": "GKS Góra",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T51",
+      "teamName": "FC Rawicz",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T52",
+      "teamName": "Zagłębie Sosnowiec II",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T53",
+      "teamName": "FC Wiśnia",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T54",
+      "teamName": "Ostrowianka",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T55",
+      "teamName": "Podbeskidzie Bielsko-Biała",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T56",
+      "teamName": "FC Legia",
+      "playerNick": "",
+      "debutSeason": "S1"
+    },
+    {
+      "id": "T57",
+      "teamName": "GKS Siedlisko",
+      "playerNick": "",
+      "debutSeason": "S1"
+    }
+  ],
+  "seasons": [
+    {
+      "id": "S1",
+      "name": "Sezon 1",
+      "shortName": "S1",
+      "status": "Zakończony",
+      "champion": "Rataj Team",
+      "runnerUp": "Widzew Łódź",
+      "thirdPlace": "KSG Górnik Zabrze",
+      "fourthPlace": "FC Czajonka",
+      "divisions": [
+        {
+          "id": "A",
+          "name": "Dywizja A",
+          "hasPlayoffs": true,
+          "groups": [
+            {
+              "id": "A",
+              "name": "Grupa A",
+              "teams": [
+                "Widzew Łódź",
+                "PNG Chrobry Głogów",
+                "Błyskawica Kończyce Wielkie",
+                "Soplicowo"
+              ],
+              "zones": {
+                "1": "promo",
+                "2": "promo",
+                "4": "relegation"
+              }
+            },
+            {
+              "id": "B",
+              "name": "Grupa B",
+              "teams": [
+                "Rataj Team",
+                "WvS",
+                "Tonianka Kraków",
+                "Legia II Warszawa"
+              ],
+              "zones": {
+                "1": "promo",
+                "2": "promo",
+                "4": "relegation"
+              }
+            },
+            {
+              "id": "C",
+              "name": "Grupa C",
+              "teams": [
+                "Raków",
+                "MKS Ostrovia PNG",
+                "PNG Hell Knights FC",
+                "Dolcan Ząbki"
+              ],
+              "zones": {
+                "1": "promo",
+                "2": "promo",
+                "4": "relegation"
+              }
+            },
+            {
+              "id": "D",
+              "name": "Grupa D",
+              "teams": [
+                "KSG Górnik Zabrze",
+                "FC Czajonka",
+                "KS Kłos Garzyn",
+                "KS ROW Rybnik"
+              ],
+              "zones": {
+                "1": "promo",
+                "2": "promo",
+                "4": "relegation"
+              }
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "name": "Dywizja B",
+          "hasPlayoffs": false,
+          "groups": [
+            {
+              "id": "A",
+              "name": "Grupa A",
+              "teams": [
+                "Rembridge",
+                "Leśne Grajki",
+                "PNG K.S Ruch Chorzów",
+                "FKS Stal Mielec"
+              ],
+              "zones": {
+                "1": "promo",
+                "4": "rel_playoff"
+              }
+            },
+            {
+              "id": "B",
+              "name": "Grupa B",
+              "teams": [
+                "Legia Warszawa",
+                "TS Wisła Kraków",
+                "KKS Lucek",
+                "OKS WINOGRADY"
+              ],
+              "zones": {
+                "1": "promo",
+                "4": "rel_playoff"
+              }
+            },
+            {
+              "id": "C",
+              "name": "Grupa C",
+              "teams": [
+                "Marcysie-pl",
+                "FC BAYERN MUNCHEN",
+                "KKS Huragan",
+                "BORÓW CITY FC"
+              ],
+              "zones": {
+                "1": "promo",
+                "4": "rel_playoff"
+              }
+            },
+            {
+              "id": "D",
+              "name": "Grupa D",
+              "teams": [
+                "PNG Olimpia Grudziądz",
+                "Dyskobolia Grodzisk Wielkopolski",
+                "KP PISKORNIA",
+                "FC Stare Stawy"
+              ],
+              "zones": {
+                "1": "promo",
+                "4": "rel_playoff"
+              }
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "name": "Dywizja C",
+          "hasPlayoffs": false,
+          "groups": [
+            {
+              "id": "A",
+              "name": "Grupa A",
+              "teams": [
+                "Orlicz Suchedniów",
+                "Polne Krzoki Srocko",
+                "Kotwica Kołobrzeg",
+                "MMKD"
+              ],
+              "zones": {
+                "1": "promo",
+                "4": "relegation"
+              }
+            },
+            {
+              "id": "B",
+              "name": "Grupa B",
+              "teams": [
+                "Juventus Poraż",
+                "Elerciki-pl",
+                "FC Krzaki",
+                "MKS Odra Wodzisław Śląski"
+              ],
+              "zones": {
+                "1": "promo",
+                "4": "relegation"
+              }
+            },
+            {
+              "id": "C",
+              "name": "Grupa C",
+              "teams": [
+                "KKS AC HIROSLAW",
+                "Wielim Szczecinek",
+                "OKS BT Olszyny",
+                "Wisła Płock"
+              ],
+              "zones": {
+                "1": "promo",
+                "4": "relegation"
+              }
+            },
+            {
+              "id": "D",
+              "name": "Grupa D",
+              "teams": [
+                "GRZELAK FC",
+                "Club Brugge",
+                "Stal Stalowa Wola",
+                "ENEA KS Energia Kozienice"
+              ],
+              "zones": {
+                "1": "promo",
+                "4": "relegation"
+              }
+            }
+          ]
+        },
+        {
+          "id": "D",
+          "name": "Dywizja D",
+          "hasPlayoffs": false,
+          "groups": [
+            {
+              "id": "A",
+              "name": "Grupa A",
+              "teams": [
+                "Ajax Lubonia",
+                "GKS Góra",
+                "FC Rawicz",
+                "Zagłębie Sosnowiec II"
+              ],
+              "zones": {
+                "1": "promo"
+              }
+            },
+            {
+              "id": "B",
+              "name": "Grupa B",
+              "teams": [
+                "FC Wiśnia",
+                "Ostrowianka",
+                "Podbeskidzie Bielsko-Biała",
+                "FC Legia",
+                "GKS Siedlisko"
+              ],
+              "zones": {
+                "1": "promo"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pointAdjustments": {
+    "S1_D_A": {
+      "FC Rawicz": -2,
+      "Zagłębie Sosnowiec II": -2
+    },
+    "S1_D_B": {
+      "Podbeskidzie Bielsko-Biała": -4,
+      "FC Legia": -3,
+      "GKS Siedlisko": -3
+    }
+  },
+  "matches": [
+    {
+      "id": "S1_A_A_R1_1",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "A",
+      "stage": "group",
+      "round": 1,
+      "home": "Soplicowo",
+      "away": "Widzew Łódź",
+      "homeScore": 1,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_A_A_R1_2",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "A",
+      "stage": "group",
+      "round": 1,
+      "home": "PNG Chrobry Głogów",
+      "away": "Błyskawica Kończyce Wielkie",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_A_A_R2_3",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "A",
+      "stage": "group",
+      "round": 2,
+      "home": "Błyskawica Kończyce Wielkie",
+      "away": "Soplicowo",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_A_A_R2_4",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "A",
+      "stage": "group",
+      "round": 2,
+      "home": "PNG Chrobry Głogów",
+      "away": "Widzew Łódź",
+      "homeScore": 2,
+      "awayScore": 4
+    },
+    {
+      "id": "S1_A_A_R3_5",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "A",
+      "stage": "group",
+      "round": 3,
+      "home": "Soplicowo",
+      "away": "PNG Chrobry Głogów",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_A_A_R3_6",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "A",
+      "stage": "group",
+      "round": 3,
+      "home": "Błyskawica Kończyce Wielkie",
+      "away": "Widzew Łódź",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_A_A_R4_7",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "A",
+      "stage": "group",
+      "round": 4,
+      "home": "Widzew Łódź",
+      "away": "Soplicowo",
+      "homeScore": 5,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_A_A_R4_8",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "A",
+      "stage": "group",
+      "round": 4,
+      "home": "Błyskawica Kończyce Wielkie",
+      "away": "PNG Chrobry Głogów",
+      "homeScore": 1,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_A_A_R5_9",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "A",
+      "stage": "group",
+      "round": 5,
+      "home": "Soplicowo",
+      "away": "Błyskawica Kończyce Wielkie",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_A_A_R5_10",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "A",
+      "stage": "group",
+      "round": 5,
+      "home": "Widzew Łódź",
+      "away": "PNG Chrobry Głogów",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_A_A_R6_11",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "A",
+      "stage": "group",
+      "round": 6,
+      "home": "PNG Chrobry Głogów",
+      "away": "Soplicowo",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_A_A_R6_12",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "A",
+      "stage": "group",
+      "round": 6,
+      "home": "Widzew Łódź",
+      "away": "Błyskawica Kończyce Wielkie",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_A_B_R1_1",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "B",
+      "stage": "group",
+      "round": 1,
+      "home": "Legia II Warszawa",
+      "away": "Rataj Team",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_A_B_R1_2",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "B",
+      "stage": "group",
+      "round": 1,
+      "home": "WvS",
+      "away": "Tonianka Kraków",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_A_B_R2_3",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "B",
+      "stage": "group",
+      "round": 2,
+      "home": "Tonianka Kraków",
+      "away": "Legia II Warszawa",
+      "homeScore": 4,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_A_B_R2_4",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "B",
+      "stage": "group",
+      "round": 2,
+      "home": "WvS",
+      "away": "Rataj Team",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_A_B_R3_5",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "B",
+      "stage": "group",
+      "round": 3,
+      "home": "Legia II Warszawa",
+      "away": "WvS",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_A_B_R3_6",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "B",
+      "stage": "group",
+      "round": 3,
+      "home": "Tonianka Kraków",
+      "away": "Rataj Team",
+      "homeScore": 0,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_A_B_R4_7",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "B",
+      "stage": "group",
+      "round": 4,
+      "home": "Rataj Team",
+      "away": "Legia II Warszawa",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_A_B_R4_8",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "B",
+      "stage": "group",
+      "round": 4,
+      "home": "Tonianka Kraków",
+      "away": "WvS",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_A_B_R5_9",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "B",
+      "stage": "group",
+      "round": 5,
+      "home": "Legia II Warszawa",
+      "away": "Tonianka Kraków",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_A_B_R5_10",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "B",
+      "stage": "group",
+      "round": 5,
+      "home": "Rataj Team",
+      "away": "WvS",
+      "homeScore": 3,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_A_B_R6_11",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "B",
+      "stage": "group",
+      "round": 6,
+      "home": "WvS",
+      "away": "Legia II Warszawa",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_A_B_R6_12",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "B",
+      "stage": "group",
+      "round": 6,
+      "home": "Rataj Team",
+      "away": "Tonianka Kraków",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_A_C_R1_1",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "C",
+      "stage": "group",
+      "round": 1,
+      "home": "Dolcan Ząbki",
+      "away": "PNG Hell Knights FC",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_A_C_R1_2",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "C",
+      "stage": "group",
+      "round": 1,
+      "home": "MKS Ostrovia PNG",
+      "away": "Raków",
+      "homeScore": 1,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_A_C_R2_3",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "C",
+      "stage": "group",
+      "round": 2,
+      "home": "Raków",
+      "away": "Dolcan Ząbki",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_A_C_R2_4",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "C",
+      "stage": "group",
+      "round": 2,
+      "home": "MKS Ostrovia PNG",
+      "away": "PNG Hell Knights FC",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_A_C_R3_5",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "C",
+      "stage": "group",
+      "round": 3,
+      "home": "Dolcan Ząbki",
+      "away": "MKS Ostrovia PNG",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_A_C_R3_6",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "C",
+      "stage": "group",
+      "round": 3,
+      "home": "Raków",
+      "away": "PNG Hell Knights FC",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_A_C_R4_7",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "C",
+      "stage": "group",
+      "round": 4,
+      "home": "PNG Hell Knights FC",
+      "away": "Dolcan Ząbki",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_A_C_R4_8",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "C",
+      "stage": "group",
+      "round": 4,
+      "home": "Raków",
+      "away": "MKS Ostrovia PNG",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_A_C_R5_9",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "C",
+      "stage": "group",
+      "round": 5,
+      "home": "Dolcan Ząbki",
+      "away": "Raków",
+      "homeScore": 1,
+      "awayScore": 5
+    },
+    {
+      "id": "S1_A_C_R5_10",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "C",
+      "stage": "group",
+      "round": 5,
+      "home": "PNG Hell Knights FC",
+      "away": "MKS Ostrovia PNG",
+      "homeScore": 1,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_A_C_R6_11",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "C",
+      "stage": "group",
+      "round": 6,
+      "home": "MKS Ostrovia PNG",
+      "away": "Dolcan Ząbki",
+      "homeScore": 3,
+      "awayScore": 4
+    },
+    {
+      "id": "S1_A_C_R6_12",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "C",
+      "stage": "group",
+      "round": 6,
+      "home": "PNG Hell Knights FC",
+      "away": "Raków",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_A_D_R1_1",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "D",
+      "stage": "group",
+      "round": 1,
+      "home": "FC Czajonka",
+      "away": "KS ROW Rybnik",
+      "homeScore": 1,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_A_D_R1_2",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "D",
+      "stage": "group",
+      "round": 1,
+      "home": "KSG Górnik Zabrze",
+      "away": "KS Kłos Garzyn",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_A_D_R2_3",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "D",
+      "stage": "group",
+      "round": 2,
+      "home": "KS Kłos Garzyn",
+      "away": "FC Czajonka",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_A_D_R2_4",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "D",
+      "stage": "group",
+      "round": 2,
+      "home": "KSG Górnik Zabrze",
+      "away": "KS ROW Rybnik",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_A_D_R3_5",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "D",
+      "stage": "group",
+      "round": 3,
+      "home": "FC Czajonka",
+      "away": "KSG Górnik Zabrze",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_A_D_R3_6",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "D",
+      "stage": "group",
+      "round": 3,
+      "home": "KS Kłos Garzyn",
+      "away": "KS ROW Rybnik",
+      "homeScore": 1,
+      "awayScore": 4
+    },
+    {
+      "id": "S1_A_D_R4_7",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "D",
+      "stage": "group",
+      "round": 4,
+      "home": "KS ROW Rybnik",
+      "away": "FC Czajonka",
+      "homeScore": 1,
+      "awayScore": 4
+    },
+    {
+      "id": "S1_A_D_R4_8",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "D",
+      "stage": "group",
+      "round": 4,
+      "home": "KS Kłos Garzyn",
+      "away": "KSG Górnik Zabrze",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_A_D_R5_9",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "D",
+      "stage": "group",
+      "round": 5,
+      "home": "FC Czajonka",
+      "away": "KS Kłos Garzyn",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_A_D_R5_10",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "D",
+      "stage": "group",
+      "round": 5,
+      "home": "KS ROW Rybnik",
+      "away": "KSG Górnik Zabrze",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_A_D_R6_11",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "D",
+      "stage": "group",
+      "round": 6,
+      "home": "KSG Górnik Zabrze",
+      "away": "FC Czajonka",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_A_D_R6_12",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "D",
+      "stage": "group",
+      "round": 6,
+      "home": "KS ROW Rybnik",
+      "away": "KS Kłos Garzyn",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_B_A_R1_1",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "A",
+      "stage": "group",
+      "round": 1,
+      "home": "PNG K.S Ruch Chorzów",
+      "away": "Leśne Grajki",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_B_A_R1_2",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "A",
+      "stage": "group",
+      "round": 1,
+      "home": "FKS Stal Mielec",
+      "away": "Rembridge",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_B_A_R2_3",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "A",
+      "stage": "group",
+      "round": 2,
+      "home": "Rembridge",
+      "away": "PNG K.S Ruch Chorzów",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_B_A_R2_4",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "A",
+      "stage": "group",
+      "round": 2,
+      "home": "FKS Stal Mielec",
+      "away": "Leśne Grajki",
+      "homeScore": 1,
+      "awayScore": 4
+    },
+    {
+      "id": "S1_B_A_R3_5",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "A",
+      "stage": "group",
+      "round": 3,
+      "home": "PNG K.S Ruch Chorzów",
+      "away": "FKS Stal Mielec",
+      "homeScore": 5,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_A_R3_6",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "A",
+      "stage": "group",
+      "round": 3,
+      "home": "Rembridge",
+      "away": "Leśne Grajki",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_A_R4_7",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "A",
+      "stage": "group",
+      "round": 4,
+      "home": "Leśne Grajki",
+      "away": "PNG K.S Ruch Chorzów",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_B_A_R4_8",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "A",
+      "stage": "group",
+      "round": 4,
+      "home": "Rembridge",
+      "away": "FKS Stal Mielec",
+      "homeScore": 4,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_A_R5_9",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "A",
+      "stage": "group",
+      "round": 5,
+      "home": "PNG K.S Ruch Chorzów",
+      "away": "Rembridge",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_B_A_R5_10",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "A",
+      "stage": "group",
+      "round": 5,
+      "home": "Leśne Grajki",
+      "away": "FKS Stal Mielec",
+      "homeScore": 4,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_A_R6_11",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "A",
+      "stage": "group",
+      "round": 6,
+      "home": "FKS Stal Mielec",
+      "away": "PNG K.S Ruch Chorzów",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_A_R6_12",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "A",
+      "stage": "group",
+      "round": 6,
+      "home": "Leśne Grajki",
+      "away": "Rembridge",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_B_R1_1",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "B",
+      "stage": "group",
+      "round": 1,
+      "home": "Legia Warszawa",
+      "away": "TS Wisła Kraków",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_B_B_R1_2",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "B",
+      "stage": "group",
+      "round": 1,
+      "home": "KKS Lucek",
+      "away": "OKS WINOGRADY",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_B_B_R2_3",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "B",
+      "stage": "group",
+      "round": 2,
+      "home": "OKS WINOGRADY",
+      "away": "Legia Warszawa",
+      "homeScore": 1,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_B_B_R2_4",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "B",
+      "stage": "group",
+      "round": 2,
+      "home": "KKS Lucek",
+      "away": "TS Wisła Kraków",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_B_R3_5",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "B",
+      "stage": "group",
+      "round": 3,
+      "home": "Legia Warszawa",
+      "away": "KKS Lucek",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_B_B_R3_6",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "B",
+      "stage": "group",
+      "round": 3,
+      "home": "OKS WINOGRADY",
+      "away": "TS Wisła Kraków",
+      "homeScore": 4,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_B_R4_7",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "B",
+      "stage": "group",
+      "round": 4,
+      "home": "TS Wisła Kraków",
+      "away": "Legia Warszawa",
+      "homeScore": 1,
+      "awayScore": 4
+    },
+    {
+      "id": "S1_B_B_R4_8",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "B",
+      "stage": "group",
+      "round": 4,
+      "home": "OKS WINOGRADY",
+      "away": "KKS Lucek",
+      "homeScore": 1,
+      "awayScore": 4
+    },
+    {
+      "id": "S1_B_B_R5_9",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "B",
+      "stage": "group",
+      "round": 5,
+      "home": "Legia Warszawa",
+      "away": "OKS WINOGRADY",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_B_B_R5_10",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "B",
+      "stage": "group",
+      "round": 5,
+      "home": "TS Wisła Kraków",
+      "away": "KKS Lucek",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_B_B_R6_11",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "B",
+      "stage": "group",
+      "round": 6,
+      "home": "KKS Lucek",
+      "away": "Legia Warszawa",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_B_B_R6_12",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "B",
+      "stage": "group",
+      "round": 6,
+      "home": "TS Wisła Kraków",
+      "away": "OKS WINOGRADY",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_B_C_R1_1",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "C",
+      "stage": "group",
+      "round": 1,
+      "home": "Marcysie-pl",
+      "away": "BORÓW CITY FC",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_C_R1_2",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "C",
+      "stage": "group",
+      "round": 1,
+      "home": "KKS Huragan",
+      "away": "FC BAYERN MUNCHEN",
+      "homeScore": 3,
+      "awayScore": 5
+    },
+    {
+      "id": "S1_B_C_R2_3",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "C",
+      "stage": "group",
+      "round": 2,
+      "home": "FC BAYERN MUNCHEN",
+      "away": "Marcysie-pl",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_B_C_R2_4",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "C",
+      "stage": "group",
+      "round": 2,
+      "home": "KKS Huragan",
+      "away": "BORÓW CITY FC",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_C_R3_5",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "C",
+      "stage": "group",
+      "round": 3,
+      "home": "Marcysie-pl",
+      "away": "KKS Huragan",
+      "homeScore": 1,
+      "awayScore": 4
+    },
+    {
+      "id": "S1_B_C_R3_6",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "C",
+      "stage": "group",
+      "round": 3,
+      "home": "FC BAYERN MUNCHEN",
+      "away": "BORÓW CITY FC",
+      "homeScore": 5,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_C_R4_7",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "C",
+      "stage": "group",
+      "round": 4,
+      "home": "BORÓW CITY FC",
+      "away": "Marcysie-pl",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_B_C_R4_8",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "C",
+      "stage": "group",
+      "round": 4,
+      "home": "FC BAYERN MUNCHEN",
+      "away": "KKS Huragan",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_C_R5_9",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "C",
+      "stage": "group",
+      "round": 5,
+      "home": "Marcysie-pl",
+      "away": "FC BAYERN MUNCHEN",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_C_R5_10",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "C",
+      "stage": "group",
+      "round": 5,
+      "home": "BORÓW CITY FC",
+      "away": "KKS Huragan",
+      "homeScore": 1,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_B_C_R6_11",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "C",
+      "stage": "group",
+      "round": 6,
+      "home": "KKS Huragan",
+      "away": "Marcysie-pl",
+      "homeScore": 0,
+      "awayScore": 5
+    },
+    {
+      "id": "S1_B_C_R6_12",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "C",
+      "stage": "group",
+      "round": 6,
+      "home": "BORÓW CITY FC",
+      "away": "FC BAYERN MUNCHEN",
+      "homeScore": 6,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_B_D_R1_1",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "D",
+      "stage": "group",
+      "round": 1,
+      "home": "KP PISKORNIA",
+      "away": "Dyskobolia Grodzisk Wielkopolski",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_B_D_R1_2",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "D",
+      "stage": "group",
+      "round": 1,
+      "home": "PNG Olimpia Grudziądz",
+      "away": "FC Stare Stawy",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_D_R2_3",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "D",
+      "stage": "group",
+      "round": 2,
+      "home": "FC Stare Stawy",
+      "away": "KP PISKORNIA",
+      "homeScore": 1,
+      "awayScore": 4
+    },
+    {
+      "id": "S1_B_D_R2_4",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "D",
+      "stage": "group",
+      "round": 2,
+      "home": "PNG Olimpia Grudziądz",
+      "away": "Dyskobolia Grodzisk Wielkopolski",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_D_R3_5",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "D",
+      "stage": "group",
+      "round": 3,
+      "home": "KP PISKORNIA",
+      "away": "PNG Olimpia Grudziądz",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_B_D_R3_6",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "D",
+      "stage": "group",
+      "round": 3,
+      "home": "FC Stare Stawy",
+      "away": "Dyskobolia Grodzisk Wielkopolski",
+      "homeScore": 0,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_B_D_R4_7",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "D",
+      "stage": "group",
+      "round": 4,
+      "home": "Dyskobolia Grodzisk Wielkopolski",
+      "away": "KP PISKORNIA",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_B_D_R4_8",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "D",
+      "stage": "group",
+      "round": 4,
+      "home": "FC Stare Stawy",
+      "away": "PNG Olimpia Grudziądz",
+      "homeScore": 0,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_B_D_R5_9",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "D",
+      "stage": "group",
+      "round": 5,
+      "home": "KP PISKORNIA",
+      "away": "FC Stare Stawy",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_B_D_R5_10",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "D",
+      "stage": "group",
+      "round": 5,
+      "home": "Dyskobolia Grodzisk Wielkopolski",
+      "away": "PNG Olimpia Grudziądz",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_B_D_R6_11",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "D",
+      "stage": "group",
+      "round": 6,
+      "home": "PNG Olimpia Grudziądz",
+      "away": "KP PISKORNIA",
+      "homeScore": 6,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_B_D_R6_12",
+      "seasonId": "S1",
+      "divisionId": "B",
+      "groupId": "D",
+      "stage": "group",
+      "round": 6,
+      "home": "Dyskobolia Grodzisk Wielkopolski",
+      "away": "FC Stare Stawy",
+      "homeScore": 4,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_C_A_R1_1",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "A",
+      "stage": "group",
+      "round": 1,
+      "home": "MMKD",
+      "away": "Orlicz Suchedniów",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_C_A_R1_2",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "A",
+      "stage": "group",
+      "round": 1,
+      "home": "Polne Krzoki Srocko",
+      "away": "Kotwica Kołobrzeg",
+      "homeScore": 2,
+      "awayScore": 5
+    },
+    {
+      "id": "S1_C_A_R2_3",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "A",
+      "stage": "group",
+      "round": 2,
+      "home": "Kotwica Kołobrzeg",
+      "away": "MMKD",
+      "homeScore": 3,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_C_A_R2_4",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "A",
+      "stage": "group",
+      "round": 2,
+      "home": "Polne Krzoki Srocko",
+      "away": "Orlicz Suchedniów",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_C_A_R3_5",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "A",
+      "stage": "group",
+      "round": 3,
+      "home": "MMKD",
+      "away": "Polne Krzoki Srocko",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_C_A_R3_6",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "A",
+      "stage": "group",
+      "round": 3,
+      "home": "Kotwica Kołobrzeg",
+      "away": "Orlicz Suchedniów",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_C_A_R4_7",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "A",
+      "stage": "group",
+      "round": 4,
+      "home": "Orlicz Suchedniów",
+      "away": "MMKD",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_C_A_R4_8",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "A",
+      "stage": "group",
+      "round": 4,
+      "home": "Kotwica Kołobrzeg",
+      "away": "Polne Krzoki Srocko",
+      "homeScore": 2,
+      "awayScore": 6
+    },
+    {
+      "id": "S1_C_A_R5_9",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "A",
+      "stage": "group",
+      "round": 5,
+      "home": "MMKD",
+      "away": "Kotwica Kołobrzeg",
+      "homeScore": 3,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_C_A_R5_10",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "A",
+      "stage": "group",
+      "round": 5,
+      "home": "Orlicz Suchedniów",
+      "away": "Polne Krzoki Srocko",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_C_A_R6_11",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "A",
+      "stage": "group",
+      "round": 6,
+      "home": "Polne Krzoki Srocko",
+      "away": "MMKD",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_C_A_R6_12",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "A",
+      "stage": "group",
+      "round": 6,
+      "home": "Orlicz Suchedniów",
+      "away": "Kotwica Kołobrzeg",
+      "homeScore": 5,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_C_B_R1_1",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "B",
+      "stage": "group",
+      "round": 1,
+      "home": "FC Krzaki",
+      "away": "Juventus Poraż",
+      "homeScore": 0,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_C_B_R1_2",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "B",
+      "stage": "group",
+      "round": 1,
+      "home": "Elerciki-pl",
+      "away": "MKS Odra Wodzisław Śląski",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_C_B_R2_3",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "B",
+      "stage": "group",
+      "round": 2,
+      "home": "MKS Odra Wodzisław Śląski",
+      "away": "FC Krzaki",
+      "homeScore": 1,
+      "awayScore": 4
+    },
+    {
+      "id": "S1_C_B_R2_4",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "B",
+      "stage": "group",
+      "round": 2,
+      "home": "Elerciki-pl",
+      "away": "Juventus Poraż",
+      "homeScore": 0,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_C_B_R3_5",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "B",
+      "stage": "group",
+      "round": 3,
+      "home": "FC Krzaki",
+      "away": "Elerciki-pl",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_C_B_R3_6",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "B",
+      "stage": "group",
+      "round": 3,
+      "home": "MKS Odra Wodzisław Śląski",
+      "away": "Juventus Poraż",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_C_B_R4_7",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "B",
+      "stage": "group",
+      "round": 4,
+      "home": "Juventus Poraż",
+      "away": "FC Krzaki",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_C_B_R4_8",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "B",
+      "stage": "group",
+      "round": 4,
+      "home": "MKS Odra Wodzisław Śląski",
+      "away": "Elerciki-pl",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_C_B_R5_9",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "B",
+      "stage": "group",
+      "round": 5,
+      "home": "FC Krzaki",
+      "away": "MKS Odra Wodzisław Śląski",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_C_B_R5_10",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "B",
+      "stage": "group",
+      "round": 5,
+      "home": "Juventus Poraż",
+      "away": "Elerciki-pl",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_C_B_R6_11",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "B",
+      "stage": "group",
+      "round": 6,
+      "home": "Elerciki-pl",
+      "away": "FC Krzaki",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_C_B_R6_12",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "B",
+      "stage": "group",
+      "round": 6,
+      "home": "Juventus Poraż",
+      "away": "MKS Odra Wodzisław Śląski",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_C_C_R1_1",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "C",
+      "stage": "group",
+      "round": 1,
+      "home": "Wielim Szczecinek",
+      "away": "OKS BT Olszyny",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_C_C_R1_2",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "C",
+      "stage": "group",
+      "round": 1,
+      "home": "Wisła Płock",
+      "away": "KKS AC HIROSLAW",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_C_C_R2_3",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "C",
+      "stage": "group",
+      "round": 2,
+      "home": "KKS AC HIROSLAW",
+      "away": "Wielim Szczecinek",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_C_C_R2_4",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "C",
+      "stage": "group",
+      "round": 2,
+      "home": "Wisła Płock",
+      "away": "OKS BT Olszyny",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_C_C_R3_5",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "C",
+      "stage": "group",
+      "round": 3,
+      "home": "Wielim Szczecinek",
+      "away": "Wisła Płock",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_C_C_R3_6",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "C",
+      "stage": "group",
+      "round": 3,
+      "home": "KKS AC HIROSLAW",
+      "away": "OKS BT Olszyny",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_C_C_R4_7",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "C",
+      "stage": "group",
+      "round": 4,
+      "home": "OKS BT Olszyny",
+      "away": "Wielim Szczecinek",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_C_C_R4_8",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "C",
+      "stage": "group",
+      "round": 4,
+      "home": "KKS AC HIROSLAW",
+      "away": "Wisła Płock",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_C_C_R5_9",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "C",
+      "stage": "group",
+      "round": 5,
+      "home": "Wielim Szczecinek",
+      "away": "KKS AC HIROSLAW",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_C_C_R5_10",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "C",
+      "stage": "group",
+      "round": 5,
+      "home": "OKS BT Olszyny",
+      "away": "Wisła Płock",
+      "homeScore": 3,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_C_C_R6_11",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "C",
+      "stage": "group",
+      "round": 6,
+      "home": "Wisła Płock",
+      "away": "Wielim Szczecinek",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_C_C_R6_12",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "C",
+      "stage": "group",
+      "round": 6,
+      "home": "OKS BT Olszyny",
+      "away": "KKS AC HIROSLAW",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_C_D_R1_1",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "D",
+      "stage": "group",
+      "round": 1,
+      "home": "Club Brugge",
+      "away": "GRZELAK FC",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_C_D_R1_2",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "D",
+      "stage": "group",
+      "round": 1,
+      "home": "Stal Stalowa Wola",
+      "away": "ENEA KS Energia Kozienice",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_C_D_R2_3",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "D",
+      "stage": "group",
+      "round": 2,
+      "home": "ENEA KS Energia Kozienice",
+      "away": "Club Brugge",
+      "homeScore": 0,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_C_D_R2_4",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "D",
+      "stage": "group",
+      "round": 2,
+      "home": "Stal Stalowa Wola",
+      "away": "GRZELAK FC",
+      "homeScore": 1,
+      "awayScore": 5
+    },
+    {
+      "id": "S1_C_D_R3_5",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "D",
+      "stage": "group",
+      "round": 3,
+      "home": "Club Brugge",
+      "away": "Stal Stalowa Wola",
+      "homeScore": 4,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_C_D_R3_6",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "D",
+      "stage": "group",
+      "round": 3,
+      "home": "ENEA KS Energia Kozienice",
+      "away": "GRZELAK FC",
+      "homeScore": 0,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_C_D_R4_7",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "D",
+      "stage": "group",
+      "round": 4,
+      "home": "GRZELAK FC",
+      "away": "Club Brugge",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_C_D_R4_8",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "D",
+      "stage": "group",
+      "round": 4,
+      "home": "ENEA KS Energia Kozienice",
+      "away": "Stal Stalowa Wola",
+      "homeScore": 0,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_C_D_R5_9",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "D",
+      "stage": "group",
+      "round": 5,
+      "home": "Club Brugge",
+      "away": "ENEA KS Energia Kozienice",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_C_D_R5_10",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "D",
+      "stage": "group",
+      "round": 5,
+      "home": "GRZELAK FC",
+      "away": "Stal Stalowa Wola",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_C_D_R6_11",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "D",
+      "stage": "group",
+      "round": 6,
+      "home": "Stal Stalowa Wola",
+      "away": "Club Brugge",
+      "homeScore": 0,
+      "awayScore": 4
+    },
+    {
+      "id": "S1_C_D_R6_12",
+      "seasonId": "S1",
+      "divisionId": "C",
+      "groupId": "D",
+      "stage": "group",
+      "round": 6,
+      "home": "GRZELAK FC",
+      "away": "ENEA KS Energia Kozienice",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_D_A_R1_1",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "A",
+      "stage": "group",
+      "round": 1,
+      "home": "GKS Góra",
+      "away": "Zagłębie Sosnowiec II",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_D_A_R1_2",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "A",
+      "stage": "group",
+      "round": 1,
+      "home": "Ajax Lubonia",
+      "away": "FC Rawicz",
+      "homeScore": 3,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_D_A_R2_3",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "A",
+      "stage": "group",
+      "round": 2,
+      "home": "FC Rawicz",
+      "away": "GKS Góra",
+      "homeScore": 5,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_D_A_R2_4",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "A",
+      "stage": "group",
+      "round": 2,
+      "home": "Ajax Lubonia",
+      "away": "Zagłębie Sosnowiec II",
+      "homeScore": 5,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_D_A_R3_5",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "A",
+      "stage": "group",
+      "round": 3,
+      "home": "GKS Góra",
+      "away": "Ajax Lubonia",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_D_A_R3_6",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "A",
+      "stage": "group",
+      "round": 3,
+      "home": "FC Rawicz",
+      "away": "Zagłębie Sosnowiec II",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_D_A_R4_7",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "A",
+      "stage": "group",
+      "round": 4,
+      "home": "Zagłębie Sosnowiec II",
+      "away": "GKS Góra",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_D_A_R4_8",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "A",
+      "stage": "group",
+      "round": 4,
+      "home": "FC Rawicz",
+      "away": "Ajax Lubonia",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_D_A_R5_9",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "A",
+      "stage": "group",
+      "round": 5,
+      "home": "GKS Góra",
+      "away": "FC Rawicz",
+      "homeScore": 2,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_D_A_R5_10",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "A",
+      "stage": "group",
+      "round": 5,
+      "home": "Zagłębie Sosnowiec II",
+      "away": "Ajax Lubonia",
+      "homeScore": 1,
+      "awayScore": 5
+    },
+    {
+      "id": "S1_D_A_R6_11",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "A",
+      "stage": "group",
+      "round": 6,
+      "home": "Ajax Lubonia",
+      "away": "GKS Góra",
+      "homeScore": 3,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_D_A_R6_12",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "A",
+      "stage": "group",
+      "round": 6,
+      "home": "Zagłębie Sosnowiec II",
+      "away": "FC Rawicz",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_D_B_R1_1",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 1,
+      "home": "GKS Siedlisko",
+      "away": "FC Wiśnia",
+      "homeScore": 0,
+      "awayScore": 9
+    },
+    {
+      "id": "S1_D_B_R1_2",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 1,
+      "home": "FC Legia",
+      "away": "Podbeskidzie Bielsko-Biała",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_D_B_R2_3",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 2,
+      "home": "Podbeskidzie Bielsko-Biała",
+      "away": "Ostrowianka",
+      "homeScore": 0,
+      "awayScore": 5
+    },
+    {
+      "id": "S1_D_B_R2_4",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 2,
+      "home": "FC Legia",
+      "away": "GKS Siedlisko",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_D_B_R3_5",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 3,
+      "home": "FC Wiśnia",
+      "away": "FC Legia",
+      "homeScore": 10,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_D_B_R3_6",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 3,
+      "home": "Ostrowianka",
+      "away": "GKS Siedlisko",
+      "homeScore": 7,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_D_B_R4_7",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 4,
+      "home": "GKS Siedlisko",
+      "away": "Podbeskidzie Bielsko-Biała",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_D_B_R4_8",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 4,
+      "home": "Ostrowianka",
+      "away": "FC Wiśnia",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_D_B_R5_9",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 5,
+      "home": "FC Legia",
+      "away": "Ostrowianka",
+      "homeScore": 1,
+      "awayScore": 5
+    },
+    {
+      "id": "S1_D_B_R5_10",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 5,
+      "home": "Podbeskidzie Bielsko-Biała",
+      "away": "FC Wiśnia",
+      "homeScore": 0,
+      "awayScore": 5
+    },
+    {
+      "id": "S1_D_B_R6_11",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 6,
+      "home": "FC Wiśnia",
+      "away": "GKS Siedlisko",
+      "homeScore": 7,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_D_B_R6_12",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 6,
+      "home": "Podbeskidzie Bielsko-Biała",
+      "away": "FC Legia",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_D_B_R7_13",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 7,
+      "home": "Ostrowianka",
+      "away": "Podbeskidzie Bielsko-Biała",
+      "homeScore": 3,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_D_B_R7_14",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 7,
+      "home": "GKS Siedlisko",
+      "away": "FC Legia",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_D_B_R8_15",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 8,
+      "home": "FC Legia",
+      "away": "FC Wiśnia",
+      "homeScore": 1,
+      "awayScore": 7
+    },
+    {
+      "id": "S1_D_B_R8_16",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 8,
+      "home": "GKS Siedlisko",
+      "away": "Ostrowianka",
+      "homeScore": 0,
+      "awayScore": 8
+    },
+    {
+      "id": "S1_D_B_R9_17",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 9,
+      "home": "Podbeskidzie Bielsko-Biała",
+      "away": "GKS Siedlisko",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_D_B_R9_18",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 9,
+      "home": "FC Wiśnia",
+      "away": "Ostrowianka",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_D_B_R10_19",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 10,
+      "home": "Ostrowianka",
+      "away": "FC Legia",
+      "homeScore": 7,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_D_B_R10_20",
+      "seasonId": "S1",
+      "divisionId": "D",
+      "groupId": "B",
+      "stage": "group",
+      "round": 10,
+      "home": "FC Wiśnia",
+      "away": "Podbeskidzie Bielsko-Biała",
+      "homeScore": 2,
+      "awayScore": 4
+    },
+    {
+      "id": "S1_A_PO_QF1_1",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "PO",
+      "stage": "qf",
+      "tie": "Ćwierćfinał 1",
+      "leg": 1,
+      "home": "Widzew Łódź",
+      "away": "WvS",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_A_PO_QF1_2",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "PO",
+      "stage": "qf",
+      "tie": "Ćwierćfinał 1",
+      "leg": 2,
+      "home": "WvS",
+      "away": "Widzew Łódź",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_A_PO_QF2_1",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "PO",
+      "stage": "qf",
+      "tie": "Ćwierćfinał 2",
+      "leg": 1,
+      "home": "Raków",
+      "away": "FC Czajonka",
+      "homeScore": 1,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_A_PO_QF2_2",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "PO",
+      "stage": "qf",
+      "tie": "Ćwierćfinał 2",
+      "leg": 2,
+      "home": "FC Czajonka",
+      "away": "Raków",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_A_PO_QF3_1",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "PO",
+      "stage": "qf",
+      "tie": "Ćwierćfinał 3",
+      "leg": 1,
+      "home": "Rataj Team",
+      "away": "PNG Chrobry Głogów",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "id": "S1_A_PO_QF3_2",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "PO",
+      "stage": "qf",
+      "tie": "Ćwierćfinał 3",
+      "leg": 2,
+      "home": "PNG Chrobry Głogów",
+      "away": "Rataj Team",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_A_PO_QF4_1",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "PO",
+      "stage": "qf",
+      "tie": "Ćwierćfinał 4",
+      "leg": 1,
+      "home": "KSG Górnik Zabrze",
+      "away": "MKS Ostrovia PNG",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "id": "S1_A_PO_QF4_2",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "PO",
+      "stage": "qf",
+      "tie": "Ćwierćfinał 4",
+      "leg": 2,
+      "home": "MKS Ostrovia PNG",
+      "away": "KSG Górnik Zabrze",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_A_PO_SF1_1",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "PO",
+      "stage": "sf",
+      "tie": "Półfinał 1",
+      "leg": 1,
+      "home": "Widzew Łódź",
+      "away": "FC Czajonka",
+      "homeScore": 8,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_A_PO_SF1_2",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "PO",
+      "stage": "sf",
+      "tie": "Półfinał 1",
+      "leg": 2,
+      "home": "FC Czajonka",
+      "away": "Widzew Łódź",
+      "homeScore": 2,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_A_PO_SF2_1",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "PO",
+      "stage": "sf",
+      "tie": "Półfinał 2",
+      "leg": 1,
+      "home": "Rataj Team",
+      "away": "KSG Górnik Zabrze",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "S1_A_PO_SF2_2",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "PO",
+      "stage": "sf",
+      "tie": "Półfinał 2",
+      "leg": 2,
+      "home": "KSG Górnik Zabrze",
+      "away": "Rataj Team",
+      "homeScore": 1,
+      "awayScore": 3
+    },
+    {
+      "id": "S1_A_PO_3RD",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "PO",
+      "stage": "third",
+      "tie": "Mecz o 3. miejsce",
+      "leg": 1,
+      "home": "FC Czajonka",
+      "away": "KSG Górnik Zabrze",
+      "homeScore": 3,
+      "awayScore": 4
+    },
+    {
+      "id": "S1_A_PO_FIN",
+      "seasonId": "S1",
+      "divisionId": "A",
+      "groupId": "PO",
+      "stage": "final",
+      "tie": "Finał",
+      "leg": 1,
+      "home": "Widzew Łódź",
+      "away": "Rataj Team",
+      "homeScore": 2,
+      "awayScore": 3
+    }
+  ]
+}
