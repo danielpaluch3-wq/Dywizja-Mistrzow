@@ -1,0 +1,142 @@
+name: Zbuduj APK — Dywizja Mistrzów
+
+on:
+  push:
+    branches: ["main", "master"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pobierz kod repozytorium
+        uses: actions/checkout@v4
+
+      - name: Rozpakuj paczkę ZIP (dla wgrywania z telefonu)
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -e
+          if [ ! -f "package.json" ]; then
+            ZIP_FILE=$(ls -1 *.zip 2>/dev/null | head -n 1 || true)
+            if [ -z "$ZIP_FILE" ]; then
+              echo "BŁĄD: Nie znaleziono pliku .zip ani package.json w głównym katalogu repozytorium."
+              exit 1
+            fi
+            echo "Rozpakowuję: $ZIP_FILE"
+            rm -rf /tmp/dm_unpack
+            mkdir -p /tmp/dm_unpack
+            unzip -q "$ZIP_FILE" -d /tmp/dm_unpack
+            SRC_DIR="/tmp/dm_unpack"
+            if [ ! -f "$SRC_DIR/package.json" ] && [ -d "$SRC_DIR/dywizja-mistrzow-project" ]; then
+              SRC_DIR="$SRC_DIR/dywizja-mistrzow-project"
+            fi
+            HAD_DATA_JSON=0
+            if [ -f "www/data.json" ]; then
+              HAD_DATA_JSON=1
+              cp www/data.json /tmp/existing_data.json
+            fi
+            cp "$SRC_DIR/package.json" "$SRC_DIR/capacitor.config.json" .
+            mkdir -p www android-assets
+            cp -r "$SRC_DIR/www/." www/
+            cp -r "$SRC_DIR/android-assets/." android-assets/
+            if [ "$HAD_DATA_JSON" -eq 1 ]; then
+              cp /tmp/existing_data.json www/data.json
+              echo "Zachowano istniejący www/data.json z repozytorium."
+            else
+              git config user.name "github-actions[bot]"
+              git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git add www/data.json
+              git commit -m "Dodaj startowy www/data.json [skip ci]"
+              git push origin "HEAD:$BRANCH" || echo "Uwaga: nie udało się zapisać www/data.json (sprawdź Settings -> Actions -> General -> Read and write permissions)."
+            fi
+          fi
+
+      - name: Zainstaluj Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Zainstaluj Java 17 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Skonfiguruj automatyczną synchronizację bazy (data.json)
+        env:
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.ref_name }}
+          OWNER: ${{ github.repository_owner }}
+          REPO_NAME: ${{ github.event.repository.name }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            const cfg = {
+              remoteDataUrl: `https://raw.githubusercontent.com/${process.env.REPO}/${process.env.BRANCH}/www/data.json`,
+              githubPagesUrl: `https://${process.env.OWNER}.github.io/${process.env.REPO_NAME}/`,
+              autoSyncOnOpen: true,
+              updatedByWorkflow: true
+            };
+            fs.writeFileSync("www/sync-config.json", JSON.stringify(cfg, null, 2));
+            console.log("Skonfigurowano sync-config.json:", cfg);
+          '
+
+      - name: Zainstaluj zależności Capacitor
+        run: npm install --no-audit --no-fund
+
+      - name: Utwórz projekt Android (Capacitor)
+        run: |
+          rm -rf android
+          npx cap add android
+
+      - name: Wgraj logo i ikony Dywizja Mistrzów
+        run: |
+          RES="android/app/src/main/res"
+          rm -f "$RES/drawable/ic_launcher_background.xml" "$RES/drawable-v24/ic_launcher_foreground.xml"
+          mkdir -p "$RES/values" "$RES/mipmap-anydpi-v26"
+          cp android-assets/values/ic_launcher_background.xml "$RES/values/ic_launcher_background.xml"
+          cp android-assets/mipmap-anydpi-v26/ic_launcher.xml "$RES/mipmap-anydpi-v26/ic_launcher.xml"
+          cp android-assets/mipmap-anydpi-v26/ic_launcher_round.xml "$RES/mipmap-anydpi-v26/ic_launcher_round.xml"
+          for d in mdpi hdpi xhdpi xxhdpi xxxhdpi; do
+            mkdir -p "$RES/mipmap-$d"
+            cp "android-assets/mipmap-$d/"*.png "$RES/mipmap-$d/"
+          done
+          find "$RES" -name "splash.png" -exec cp android-assets/splash.png {} \;
+          if [ -f "$RES/drawable/splash.png" ]; then
+            cp android-assets/splash.png "$RES/drawable/splash.png"
+          fi
+
+      - name: Zsynchronizuj pliki webowe z projektem Android
+        run: npx cap sync android
+
+      - name: Skompiluj plik APK
+        run: |
+          chmod +x android/gradlew
+          cd android
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Przygotuj plik Dywizja-Mistrzow.apk
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk Dywizja-Mistrzow.apk
+          ls -lh Dywizja-Mistrzow.apk
+
+      - name: Zapisz APK jako Artifact (Actions)
+        uses: actions/upload-artifact@v4
+        with:
+          name: Dywizja-Mistrzow-APK
+          path: Dywizja-Mistrzow.apk
+
+      - name: Opublikuj publiczny link do pobrania APK (Releases)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: "Dywizja Mistrzów — najnowsze APK"
+          body: |
+            Pobierz plik **Dywizja-Mistrzow.apk** i zainstaluj na telefonie z Androidem.
+            Po zainstalowaniu apka sama pobiera aktualizacje bazy (`www/data.json`) z tego repozytorium przy każdym uruchomieniu.
+          files: Dywizja-Mistrzow.apk
+          make_latest: "true"
